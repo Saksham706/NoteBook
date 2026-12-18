@@ -6,7 +6,7 @@ const { validationResult } = require("express-validator");
 
 const JWT_SECRET =  process.env.JWT_SECRET;
 
-// Create a new user
+// Create a new user `
 exports.createUser = async (req, res) => {
   let success = false;
   const errors = validationResult(req);

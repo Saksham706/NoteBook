@@ -3,6 +3,10 @@ node_modules/
 .env
 .DS_Store
 
+# Ignore all env files in any folder
+**/.env
+**/.env.*
+
 # Logs
 logs
 *.log
